@@ -1,0 +1,24 @@
+# === Python / FastAPI / Poetry ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+venv/
+poetry.lock
+
+# === / React /
+node_modules/
+dist/
+.env.local
+.env.development
+.env.production
+*.log
+
+# === IDEs / OS ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
